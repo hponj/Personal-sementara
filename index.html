@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mdj.faheem — Software Developer</title>
+
+  <!-- Tailwind CDN (simple + fast to host on GitHub Pages) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: {
+              950: "#05060A",
+              900: "#070A12",
+              850: "#0A0F1A",
+              800: "#0B1220",
+              700: "#101A2C",
+            },
+            neon: { 500: "#7C3AED", 400: "#8B5CF6", 200: "#C4B5FD" }
+          },
+          boxShadow: {
+            soft: "0 12px 36px rgba(0,0,0,.35)",
+            glow: "0 0 0 1px rgba(124,58,237,.22), 0 14px 44px rgba(124,58,237,.16)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+
+<body class="bg-ink-950 text-white antialiased selection:bg-neon-500/40 selection:text-white">
+  <!-- soft background blobs -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-40 -left-40 h-[520px] w-[520px] rounded-full bg-neon-500/18 blur-3xl"></div>
+    <div class="absolute top-1/3 -right-44 h-[560px] w-[560px] rounded-full bg-blue-500/10 blur-3xl"></div>
+    <div class="absolute bottom-[-220px] left-1/3 h-[520px] w-[520px] rounded-full bg-fuchsia-500/10 blur-3xl"></div>
+    <div
+      class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(124,58,237,.12),transparent_42%),radial-gradient(circle_at_bottom,rgba(59,130,246,.10),transparent_45%)]">
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-ink-950/70 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+      <a href="#home" class="flex items-center gap-2">
+        <span
+          class="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-neon-500/90 to-blue-500/70 shadow-glow">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 8l-4 4 4 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M17 8l4 4-4 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M14 4l-4 16" stroke="white" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <div class="font-semibold tracking-wide">My Portfolio</div>
+          <div class="text-xs text-white/55">software developer</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm text-white/70 md:flex">
+        <a class="hover:text-white transition" href="#services">Services</a>
+        <a class="hover:text-white transition" href="#work">Work</a>
+        <a class="hover:text-white transition" href="#testimonials">Testimonials</a>
+        <a class="hover:text-white transition" href="#contact">Contact</a>
+      </nav>
+
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="#contact"
+          class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/80 hover:bg-white/10 transition">
+          Say hi
+        </a>
+        <a href="#contact"
+          class="rounded-xl bg-gradient-to-r from-neon-500 to-blue-500 px-4 py-2 text-sm font-semibold shadow-glow hover:opacity-90 transition">
+          Get Started
+        </a>
+      </div>
+
+      <button id="menuBtn"
+        class="md:hidden rounded-xl border border-white/10 bg-white/5 p-2 hover:bg-white/10 transition"
+        aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke="white" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="md:hidden hidden border-t border-white/5 bg-ink-950/90 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 py-4 flex flex-col gap-3 text-white/80">
+        <a class="py-2" href="#services">Services</a>
+        <a class="py-2" href="#work">Work</a>
+        <a class="py-2" href="#testimonials">Testimonials</a>
+        <a class="py-2" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:py-20">
+      <div class="reveal">
+        <div
+          class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/70">
+          <span class="inline-block h-2 w-2 rounded-full bg-neon-500"></span>
+          <span>Hi • Everyone</span>
+        </div>
+
+        <h1 class="mt-6 text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
+          Moahmmed Dhihibarveant Jiazhen
+          <span class="bg-gradient-to-r from-neon-400 to-blue-400 bg-clip-text text-transparent">Faheem</span>
+
+        </h1>
+
+        <p class="mt-4 max-w-xl text-white/70">
+          I'm a student at IDN Boarding School. I have a great ambition to become a businessman in the digital industry,
+          with a focus on tech and innovation.
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+          <a href="#contact"
+            class="rounded-xl bg-gradient-to-r from-neon-500 to-blue-500 px-5 py-3 text-sm font-semibold shadow-glow hover:opacity-90 transition">
+            Contact me
+          </a>
+          <a href="#work"
+            class="rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm text-white/80 hover:bg-white/10 transition">
+            See projects
+          </a>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center gap-2 text-xs text-white/55">
+          <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1">Frontend</span>
+          <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1">Backend</span>
+          <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1">API</span>
+          <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1">Deployment</span>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="reveal">
+        <h2 class="text-2xl font-semibold md:text-3xl">Services</h2>
+        <p class="mt-2 text-white/70">Fokus ke hal yang paling sering dibutuhin.</p>
+      </div>
+
+      <div class="mt-8 grid gap-4 md:grid-cols-3">
+        <div class="reveal card">
+          <div class="icon">🧩</div>
+          <h3 class="mt-4 font-semibold">Web development</h3>
+          <p class="mt-2 text-sm text-white/60">Landing page, dashboard, admin panel.</p>
+        </div>
+
+        <div class="reveal card">
+          <div class="icon">📱</div>
+          <h3 class="mt-4 font-semibold">Mobile (basic)</h3>
+          <p class="mt-2 text-sm text-white/60">Prototype / simple app untuk validasi.</p>
+        </div>
+
+        <div class="reveal card">
+          <div class="icon">🤖</div>
+          <h3 class="mt-4 font-semibold">Automation</h3>
+          <p class="mt-2 text-sm text-white/60">Automasi sebuah pekerjaan dengan bot.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="reveal">
+        <h2 class="text-2xl font-semibold md:text-3xl">Work</h2>
+        <p class="mt-2 text-white/70">Beberapa karya saya.</p>
+      </div>
+
+      <div class="mt-8 grid gap-4 md:grid-cols-3">
+        <article class="reveal rounded-3xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+          <img class="h-36 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50"
+            src="assets/Image/carspotx.png" alt="Project A">
+          <h3 class="mt-4 font-semibold">CarSpotX</h3>
+          <p class="mt-2 text-sm text-white/60">Website untuk rental mobil.</p>
+        </article>
+
+        <article class="reveal rounded-3xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+          <img class="h-36 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50"
+            src="assets/Image/idn-cart.png" alt="Project B">
+          <h3 class="mt-4 font-semibold">IDN-Cart</h3>
+          <p class="mt-2 text-sm text-white/60">Project Bersama Terbaru.</p>
+        </article>
+
+        <article class="reveal rounded-3xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+          <img class="h-36 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50"
+            src="assets/Image/bot.png" alt="Project C">
+          <h3 class="mt-4 font-semibold">Selenium Bot</h3>
+          <p class="mt-2 text-sm text-white/60">Bot Automotasi untuk promosi.</p>
+        </article>
+
+        <article class="reveal rounded-3xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+          <img class="h-36 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50"
+            src="assets/Image/idn-sport.png" alt="Project C">
+          <h3 class="mt-4 font-semibold">IDN Sport-center</h3>
+          <p class="mt-2 text-sm text-white/60">Project Akhir Team.</p>
+        </article>
+        <article class="reveal rounded-3xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+          <img class="h-36 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50"
+            src="assets/Image/liberty.png" alt="Project C">
+          <h3 class="mt-4 font-semibold">LIBERTYWALK</h3>
+          <p class="mt-2 text-sm text-white/60">Website Libertywalk Buatan.</p>
+        </article>
+        <article class="reveal rounded-3xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+          <img class="h-36 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50"
+            src="assets/Image/biografi.png" alt="Project C">
+          <h3 class="mt-4 font-semibold">Biografi Website</h3>
+          <p class="mt-2 text-sm text-white/60">Website Biografi Untuk Latihan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sertificate -->
+  <section id="sertificate" class="py-14">
+    <div class="mx-auto max-w-6xl px-8">
+      <div class="reveal relative">
+        <h2 class="text-2xl font-semibold md:text-3xl">Sertificate</h2>
+        <p class="mt-2 text-white/70">Beberapa sertifikat yang saya miliki.</p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-4">
+          
+          <article class="reveal rounded-3xl border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+            <img src="assets/Image/Sertifikat1.png" alt="" srcset="" class="h-40 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50">
+            <h3 class="mt-4 font-semibold">Lomaba PNBITC Web dasar</h3>
+            <p class="mt-2 text-sm text-white/60">Sertifikat Lomba PNBITC Bali 2022.</p>
+          </article>
+          <article class="reveal rounded-3xl border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+            <img src="assets/Image/Sertifikat2.png" alt="" srcset="" class="h-40 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50">
+            <h3 class="mt-4 font-semibold">Sertificate Web Dasar</h3>
+            <p class="mt-2 text-sm text-white/60">Sertifikat kursus Web Dasar.</p>
+          </article>
+          <article class="reveal rounded-3xl border-white/10 bg-white/5 p-5 hover:bg-white/10 transition">
+            <img src="assets/Image/Sertifikat3.png" alt="" srcset="" class="h-40 w-full rounded-2xl object-cover border border-white/10 bg-ink-900/50">
+            <h3 class="mt-4 font-semibold">Sertificate Git</h3>
+            <p class="mt-2 text-sm text-white/60">Sertifikat kursus GIT. </p>
+          </article>
+
+
+         
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Contact (simple, "still learning" vibe) -->
+  <section id="contact" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="reveal rounded-3xl border border-white/10 bg-white/5 p-8 md:p-10">
+        <div class="grid gap-8 md:grid-cols-2 md:items-center">
+          <div>
+            <h2 class="text-2xl font-semibold md:text-3xl">Contact</h2>
+            <p class="mt-2 text-white/70">
+              Email saya (atau bisa juga DM Instagram) untuk ngobrol, tanya-tanya, atau bahkan kerja sama. Saya terbuka untuk
+            </p>
+            <div class="mt-4 text-sm">
+              <a class="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-ink-900/40 px-4 py-3 hover:bg-white/10 transition"
+                href="mailto:hello@yourdomain.com">
+                <span>✉️</span>
+                <span>mdj.faheem6@gmail.com</span>
+              </a>
+            </div>
+
+          </div>
+
+          <form class="rounded-3xl border border-white/10 bg-ink-900/40 p-6">
+            <label class="text-xs text-white/55">Message</label>
+            <textarea
+              class="mt-2 w-full rounded-2xl border border-white/10 bg-ink-950/50 px-4 py-3 text-sm outline-none focus:border-neon-500/60"
+              rows="5" placeholder="Tulis pesan singkat..."></textarea>
+            <button id="copyBtn" type="button"
+              class="mt-4 w-full rounded-2xl bg-gradient-to-r from-neon-500 to-blue-500 px-5 py-3 text-sm font-semibold shadow-glow hover:opacity-90 transition">
+              Copy email address
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5 py-10">
+    <div class="mx-auto max-w-6xl px-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+      <div class="text-sm text-white/60">
+        © <span id="year"></span> Portfolio sementara.
+      </div>
+      <div class="text-sm text-white/60 flex gap-4">
+        <a class="hover:text-white transition" href="#home">Top</a>
+        <a class="hover:text-white transition" href="#services">Services</a>
+        <a class="hover:text-white transition" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden">Copied ✅</div>
+
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
